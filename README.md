@@ -14,7 +14,7 @@ This repository contains the source code for the Android application.
   * `src/main/java/`: Java source files including activities (`LoginActivity`, `DashboardActivity`, etc.).
   * `src/main/res/`: Layouts, drawables, strings, and other resources.
   * `src/main/AndroidManifest.xml`: Application configuration and component declarations.
-* `CSE489 Project Report.pdf`: Detailed documentation and report for the project.
+* `Project Report.pdf`: Detailed documentation and report for the project.
 
 ## Note
 The compiled APK (`BloodDonorManager.apk`) and the archived source (`src.rar`) are excluded from this repository. If you need the pre-compiled APK, please refer to the releases section or build it directly from the source code.
